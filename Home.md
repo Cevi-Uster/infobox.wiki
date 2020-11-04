@@ -1,0 +1,1 @@
+Willkommen in der Dokumentation von infobox dem Chäschlizettel Plugin für WordPress.
