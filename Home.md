@@ -1,1 +1,5 @@
-Willkommen in der Dokumentation von infobox dem Chäschlizettel Plugin für WordPress.
+Willkommen in der Dokumentation von infobox dem Chäschlizettel Plugin für WordPress. 
+Wenn du Fragen zum Plugin hast oder Probleme bei der Benutzung, dann findest vielleicht auf einer der folgenden Unterseiten eine Antwort.
+
+1. [Mitarbeit](Mitarbeit)
+2. [Installation](Installation)
