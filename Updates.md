@@ -8,11 +8,11 @@ Führe die Schritte 1 - 4 aus der [Installationsonaleitung](Installation) aus.
 
 ### Schritt 5
 Installiere die neue Version mit einem Klick auf den Button "Ersetzte bestehendes mit hochgeladenem".
-![Update Schritt 5](https://github.com/Cevi-Uster/infobox/blob/master/schreenshots/update01.png)
+![Update Schritt 5](https://github.com/Cevi-Uster/infobox/blob/master/screenshots/update01.png)
 
 ### Schritt 6
 Schliesse die Installation ab.
-![Update Schritt 6](https://github.com/Cevi-Uster/infobox/blob/master/schreenshots/update02.png)
+![Update Schritt 6](https://github.com/Cevi-Uster/infobox/blob/master/screenshots/update02.png)
 
 
 
