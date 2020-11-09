@@ -4,3 +4,4 @@ Wenn du Fragen zum Plugin hast oder Probleme bei der Benutzung, dann findest vie
 1. [Mitarbeit](Mitarbeit)
 2. [Installation](Installation)
 3. [Updates](Updates)
+4. [Stufen verwalten](Stufen verwalten)
