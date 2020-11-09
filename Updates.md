@@ -7,6 +7,7 @@ Um ein neuen Update zu installieren, lade es von GitHub herunter und gehe dann w
 Führe die Schritte 1 - 4 aus der [Installationsonaleitung](Installation) aus.
 
 ### Schritt 5
+![Update Schritt 5](https://github.com/Cevi-Uster/infobox/blob/master/schreenshots/update01.png)
 
 
 
