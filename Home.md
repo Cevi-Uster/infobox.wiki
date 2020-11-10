@@ -6,3 +6,4 @@ Wenn du Fragen zum Plugin hast oder Probleme bei der Benutzung, dann findest vie
 3. [Updates](Updates)
 4. [Stufen verwalten](Stufen-verwalten)
 5. [Stufenmitglieder verwalten](Stufenmitglieder-verwalten)
+6. [Chäschtlizettel auf einer Seite einbinden](Chäschtlizettel-einbinden)
