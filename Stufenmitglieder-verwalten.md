@@ -10,7 +10,7 @@ Auf dem zweiten Tab findest du eine Liste aller Stufen und ihrer zugeordneten Be
 
 ![Stufenmitgliedertabelle](https://github.com/Cevi-Uster/infobox/blob/master/screenshots/stufenmembertable.png)
 
-## Eine neue Stufe erfassen
+## Ein Benutzer einer Stufe zuordnen (Neues Stufenmitglied)
 Unterhalb der Tabelle befindet sich das Formular zum erfassen neuer Mitglieder. Wenn in in beiden Comboboxen eine Auswahl gemacht wurde, kann das neue Mitglieder mittels Klick auf "Hinzufügen" abgespeichert werden.
 
 ![Neue Stufe](https://github.com/Cevi-Uster/infobox/blob/master/screenshots/newstufenmember.png) 
