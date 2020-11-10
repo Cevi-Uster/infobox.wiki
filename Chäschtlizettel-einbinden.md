@@ -1,0 +1,1 @@
+Sobald mindestens eine Stufe erfasst ist (siehe Kapitel). Kann der Chäschtlizettel der Stufe auf einer beliebigen WordPress Seite eingebunden werden.
