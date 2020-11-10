@@ -5,3 +5,4 @@ Wenn du Fragen zum Plugin hast oder Probleme bei der Benutzung, dann findest vie
 2. [Installation](Installation)
 3. [Updates](Updates)
 4. [Stufen verwalten](Stufen-verwalten)
+5. [Stufenmitglieder verwalten](Stufenmitglieder-verwalten)
